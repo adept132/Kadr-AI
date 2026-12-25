@@ -32,7 +32,8 @@ for invalid in [dict(prerelease=True),dict(draft=True),dict(tag_name=tag+'-rc'),
 
 with TemporaryDirectory() as temp:
     for n,base in enumerate(['','https://example.github.io/Kadr-AI/','https://example.org/']):
-        out = Path(temp)/str(n)
+        # Resolve Windows short names in TEMP just as we resolve linked files below.
+        out = Path(temp).resolve()/str(n)
         with patch.object(site.urllib.request,'urlopen') as call:
             call.return_value.__enter__.return_value.read.return_value = json.dumps(release)
             site.build(out,repo if base else '',base,bool(base))
