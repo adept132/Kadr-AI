@@ -1,0 +1,67 @@
+<section class="features" id="features"><div class="wrap">
+<h2>[[What goes into an answer?|Как Кадр готовит ответ]]</h2>
+<p class="lead">[[Explore a sample study session. The examples run in your browser with prepared data.|Попробуйте на примере по эконометрике. Здесь используются готовые данные, запросы к моделям не отправляются.]]</p>
+<div class="options chapters" hidden role="group" aria-label="[[Explore features|Возможности]]">
+<button aria-controls="notes">[[Course notes|Материалы]]</button>
+<button aria-controls="checks">[[Model selection|Выбор модели]]</button>
+<button aria-controls="spending">[[Spending|Расходы]]</button>
+<button aria-controls="formats">[[Answer format|Формат ответа]]</button>
+<button aria-controls="threads">[[History and chat|История и чат]]</button>
+<button aria-controls="offline">[[Offline|Без сети]]</button></div>
+<div class="chapter" id="notes">
+<div><h3>[[Use the notation from class|Сохраните обозначения из лекции]]</h3>
+<p>[[Create an Econometrics subject, add your lecture and save the instructor’s requirements. Kadr searches by keyword and meaning on your device. Up to four matching excerpts can go to the model.|Создайте предмет «Эконометрика», добавьте лекцию и сохраните требования преподавателя. Кадр ищет по словам и смыслу на устройстве. Модели можно передать до четырёх подходящих фрагментов.]]</p>
+<p>[[Add PDF, DOCX, PPTX, XLSX, TXT or Markdown files. Use “Materials only” when the answer must rely on your course.|Поддерживаются PDF, DOCX, PPTX, XLSX, TXT и Markdown. Если важно опираться только на курс, выберите «Строго по материалам».]]</p></div>
+<div class="sample">
+<strong>[[Econometrics · Find the slope|Эконометрика · Найдите наклон]]</strong>
+<div class="options" hidden role="group" aria-label="[[Sample source|Источник для примера]]"><button aria-controls="course">[[Use materials|С учётом материалов]]</button><button aria-controls="general">[[Without notes|Без лекции]]</button></div>
+<div id="course"><div class="paper"><small>[[Lecture 04.pdf · page 8|Лекция 04.pdf · страница 8]]</small>
+<p>[[Write the fitted line as ŷ = a + bx. Use|Запишем уравнение в виде ŷ = a + bx. Используем]] <mark>b = r · sᵧ / sₓ</mark>.</p></div>
+<p class="math">b = [[−0.75|−0,75]] · 12 / 4 = [[−2.25|−2,25]]</p></div>
+<div id="general"><div class="paper"><small>[[Without course materials|Без материалов курса]]</small><p>[[A common notation for the fitted line is ŷ = β̂₀ + β̂₁x. The slope is β̂₁.|Распространённая запись уравнения регрессии — ŷ = β̂₀ + β̂₁x. Наклон обозначим β̂₁.]]</p></div><p class="math">β̂₁ = [[−0.75|−0,75]] · 12 / 4 = [[−2.25|−2,25]]</p></div>
+</div></div>
+<div class="chapter" id="checks">
+<div><h3>[[Give a doubtful answer a second look|Перепроверьте спорный ответ]]</h3>
+<p>[[Choose which providers Kadr may use. Balanced selects a model and assesses each question separately. A risky answer can go to another model for an independent solution if your budget allows.|Укажите разрешённых провайдеров. «Автоматический баланс» выбирает модель и оценивает риск ошибки по каждому заданию. Если есть сомнения и хватает бюджета, другая модель может решить задачу независимо.]]</p>
+<p>[[A disagreement may trigger further review. Models can still agree on an error. To route by difficulty, try the “Subject and level” strategy.|При расхождении возможен арбитраж. Модели могут ошибиться одинаково. Для выбора по сложности есть стратегия «По предмету и уровню».]]</p></div>
+<div class="sample"><strong>[[Example · Balanced|Пример · Автоматический баланс]]</strong>
+<div class="options" hidden role="group" aria-label="[[Example review|Пример проверки]]"><button aria-controls="uncertain">[[Disputed answer|Есть сомнения]]</button><button aria-controls="plain">[[Low risk|Низкий риск]]</button></div>
+<div id="uncertain"><p>[[Does R² prove causation?|Доказывает ли R² причинную связь?]]</p>
+<dl class="receipt"><dt>[[First model|Первая модель]]</dt><dd>[[Yes|Да]]</dd><dt>[[Second model|Вторая модель]]</dt><dd>[[No|Нет]]</dd><dt>[[Final answer after review|Ответ после арбитража]]</dt><dd>[[No|Нет]]</dd></dl>
+<p>[[R² measures fit. A third variable could influence both X and Y.|R² описывает качество подгонки. На X и Y может влиять третья переменная.]]</p></div>
+<div id="plain"><p>[[What is the sign of the slope when r = −0.75?|Какой знак у наклона при r = −0,75?]]</p>
+<dl class="receipt"><dt>[[First model|Первая модель]]</dt><dd>b &lt; 0</dd><dt>[[Second model|Вторая модель]]</dt><dd>[[Skipped|Без вызова]]</dd></dl><p>[[Both standard deviations are positive, so b has the sign of r.|Оба стандартных отклонения положительны. Знак b совпадает со знаком r.]]</p></div>
+</div></div>
+<div class="chapter" id="spending">
+<div><h3>[[Set a separate review budget|Задайте бюджет перепроверки]]</h3>
+<p>[[The session limit covers the initial request and reviews. You can set a second limit for paid checks on each image. Switch the review budget in this example to see the difference.|В лимит сессии входят первый запрос и перепроверки. Для платной проверки каждого снимка есть отдельный бюджет. Измените его в примере и сравните расходы.]]</p>
+<p>[[A zero session limit means unlimited spending. API costs are estimates based on tokens. Provider bills and subscription limits can differ.|Нулевой лимит сессии снимает ограничение расходов. Кадр оценивает стоимость по токенам. Итоговую сумму и условия подписки уточняйте у провайдера.]]</p></div>
+<div class="sample"><strong>[[Illustrative amounts · USD|Условные суммы · USD]]</strong>
+<div class="options" hidden role="group" aria-label="[[Review budget|Бюджет проверки]]"><button aria-controls="paid">[[Review up to $0.05|Проверка до $0,05]]</button><button aria-controls="local">[[Local only · $0|Локально · $0]]</button></div>
+<div id="paid"><dl class="receipt"><dt>[[Initial request|Первый запрос]]</dt><dd>[[0.02|0,02]]</dd><dt>[[Independent review|Перепроверка]]</dt><dd>[[0.03|0,03]]</dd><dt>[[Session total|Итого за сессию]]</dt><dd>[[0.05 of 0.10|0,05 из 0,10]]</dd></dl><div class="gauge half"></div><p>[[The review fits within both limits.|На перепроверку хватает обоих лимитов.]]</p></div>
+<div id="local"><dl class="receipt"><dt>[[Initial request|Первый запрос]]</dt><dd>[[0.02|0,02]]</dd><dt>[[Local checks|Локальная проверка]]</dt><dd>0</dd><dt>[[Session total|Итого за сессию]]</dt><dd>[[0.02 of 0.10|0,02 из 0,10]]</dd></dl><div class="gauge"></div><p>[[A zero review budget skips paid checks. The initial request still counts.|При нулевом бюджете платной перепроверки нет. Первый запрос всё равно оплачивается.]]</p></div></div></div>
+<div class="chapter" id="formats">
+<div><h3>[[Choose how much to show|Выберите подробность решения]]</h3><p>[[Check an option or work through the calculation. Compare the four formats for the same multiple-choice question.|Можно сверить вариант или пройти вычисления по шагам. Сравните четыре формата ответа на один вопрос.]]</p><p>[[For simple linear regression with an intercept, r = −0.75. What share of the variance does the model explain?|В парной линейной регрессии с константой r = −0,75. Какую долю дисперсии объясняет модель?]]</p>
+<p>1) 25% &nbsp; 2) [[56.25%|56,25%]] &nbsp; 3) 75%</p></div>
+<div class="sample"><strong>[[Answer format|Формат ответа]]</strong>
+<div class="options" hidden role="group" aria-label="[[Example format|Формат примера]]"><button aria-controls="full">[[Full solution|Полное решение]]</button><button aria-controls="brief">[[Brief|Кратко]]</button><button aria-controls="text">[[Label and text|Номер и текст]]</button><button aria-controls="label">[[Label only|Только номер]]</button></div>
+<div id="full"><p class="math">2) [[56.25%|56,25%]]</p><p>[[For this regression R² is the square of the correlation coefficient. Squaring removes the sign. Convert the resulting proportion to a percentage.|Для такой регрессии R² равен квадрату коэффициента корреляции. При возведении в квадрат знак минус исчезает. Переведём долю в проценты.]]</p><p class="math">R² = ([[−0.75|−0,75]])² = [[0.5625|0,5625]] = [[56.25%|56,25%]]</p></div>
+<div id="brief"><p class="math">2) [[56.25%|56,25%]]</p><p>R² = r² = [[0.5625|0,5625]].</p></div><div id="text"><p class="math">2) [[56.25%|56,25%]]</p></div><div id="label"><p class="math">2</p></div>
+</div></div>
+<div class="chapter" id="threads">
+<div><h3>[[Return to one question|Вернитесь к нужному заданию]]</h3><p>[[Find a screenshot in History and select a question number. Each question keeps its own conversation. Try switching between five questions on a practice sheet.|Найдите снимок в истории и выберите номер. У каждого задания сохраняется своя переписка. Переключитесь между пятью вопросами из тренировочного теста.]]</p>
+<p>[[Follow-ups require a connected model and history enabled. Private mode turns off new history and follow-up chats.|Для уточнений подключите модель и включите историю. В приватном режиме новые решения не сохраняются и продолжение чата отключено.]]</p></div>
+<div class="sample"><strong>[[History · Econometrics · Practice test|История · Эконометрика · Тест]]</strong>
+<div class="options numbers" hidden role="group" aria-label="[[Question number|Номер задания]]"><button aria-controls="q1">1</button><button aria-controls="q2">2</button><button aria-controls="q3">3</button><button aria-controls="q4">4</button><button aria-controls="q5">5</button></div>
+<div id="q1"><p class="bubble">[[Why is the slope negative?|Почему наклон отрицательный?]]</p><p>[[The ratio 12/4 is positive. Multiplying by −0.75 gives −2.25.|Отношение 12/4 положительное. Умножаем его на −0,75 и получаем −2,25.]]</p></div>
+<div id="q2"><p class="bubble">[[Why square r?|Зачем возводить r в квадрат?]]</p><p>[[With one predictor and an intercept, the fraction of sample variance explained by a least-squares fit is r². Here it is 56.25%.|В парной регрессии с константой доля выборочной дисперсии, которую объясняет модель МНК, равна r². Здесь это 56,25%.]]</p></div>
+<div id="q3"><p class="bubble">[[How much is left unexplained?|Какая доля осталась необъяснённой?]]</p><p>100% − [[56.25% = 43.75%|56,25% = 43,75%]].</p></div>
+<div id="q4"><p class="bubble">[[Can we find the intercept too?|Можно найти свободный член?]]</p><p>[[Use a = ȳ − bx̄. We still need the two sample means.|Используем a = ȳ − bx̄. Нужны ещё выборочные средние обеих переменных.]]</p></div>
+<div id="q5"><p class="bubble">[[What if the units of Y change from metres to centimetres?|Что изменится, если Y перевести из метров в сантиметры?]]</p><p>[[The slope changes from −2.25 to −225. The correlation and R² stay the same.|Наклон изменится с −2,25 до −225. Корреляция и R² сохранятся.]]</p></div></div></div>
+<div class="chapter" id="offline">
+<div><h3>[[Read text and calculate offline|Распознайте текст без сети]]</h3><p>[[Check OCR locally or try a supported calculation without a key. Open Quick start on Android or Guide on Windows to try the integral.|Проверьте распознанный текст или решите поддерживаемый пример без ключа. Для интеграла откройте «Быстрый старт» на Android или «Помощник» на Windows.]]</p>
+<p>[[For a full conversation, connect a provider or configure your own server. Check where it sends data before starting monitoring.|Для полноценного диалога подключите провайдера или настройте свой сервер. Перед запуском наблюдения проверьте, куда он отправляет данные.]]</p></div>
+<div class="sample"><strong>[[Offline example|Локальный пример]]</strong>
+<div class="options" hidden role="group" aria-label="[[Offline mode|Локальный режим]]"><button aria-controls="ocr">OCR</button><button aria-controls="integral">[[Offline calculations|Вычисления на устройстве]]</button></div>
+<div id="ocr"><div class="paper"><small>[[Recognized text|Распознанный текст]]</small><p class="math">∫ 12x³ dx</p></div><p>[[Check the exponent before solving.|Перед решением проверьте показатель степени.]]</p></div><div id="integral"><p class="math">∫ 12x³ dx = 3x⁴ + C</p><p>[[Check by differentiating the result. It gives 12x³.|Для проверки возьмите производную результата. Получится 12x³.]]</p></div></div></div>
+</div></section>

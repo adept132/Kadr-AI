@@ -1,0 +1,45 @@
+// SPDX-License-Identifier: GPL-3.0-only
+plugins {
+    id 'com.android.application' version '8.11.0'
+}
+
+android {
+    namespace 'app.kadrai'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'app.kadrai'
+        minSdk 28
+        targetSdk 35
+        versionCode 58
+        versionName '3.4.4'
+    }
+    buildTypes {
+        release { applicationIdSuffix '.stable' }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation files('libs/ort.aar','libs/tesseract4android-4.9.0.aar')
+}
+
+// Validate the exact AARs that supply the native code packaged into the APK.
+def libraries = [
+    'ort.aar': '04a4617a9c797cf49225595e45b5546081cb34c86ac817581141577d3b7dbfe2',
+    'tesseract4android-4.9.0.aar': 'bce5d6413a1a5ae3d7240033fbbc851ba3217d0a08d9769400e17a077f42cb2a'
+]
+def verifiedLibraries = libraries.collectEntries { name, hash -> [(file("libs/$name")): hash] }
+tasks.register('verifyLibraries') {
+    inputs.files(verifiedLibraries.keySet())
+    doLast {
+        verifiedLibraries.each { aar, hash ->
+            if (java.security.MessageDigest.getInstance('SHA-256').digest(aar.bytes).encodeHex().toString() != hash) {
+                throw new GradleException("SHA-256 mismatch for $aar.name")
+            }
+        }
+    }
+}
+tasks.named('preBuild').configure { dependsOn 'verifyLibraries' }

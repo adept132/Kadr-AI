@@ -1,0 +1,23 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#007560</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F1F5F7</item>
+        <item name="android:navigationBarColor">#F1F5F7</item>
+        <item name="android:statusBarColor">#F1F5F7</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="KadrDark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#72E7C5</item>
+        <item name="android:windowBackground">#10191E</item>
+        <item name="android:statusBarColor">#10191E</item>
+        <item name="android:navigationBarColor">#10191E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="AnswerDialog" parent="android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimAmount">0.35</item>
+    </style>
+</resources>

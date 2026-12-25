@@ -1,0 +1,51 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python scripts/check_source.py
+      - run: python scripts/catalog.py
+      - run: python tests/model_watch_test.py
+      - run: python tests/site_test.py
+      - run: python scripts/notes.py
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install Android SDK packages
+        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0"'
+      - run: ./gradlew --no-daemon :app:assembleDebug
+      - run: python tests/run.py
+      - run: python tests/visual332/contrast.py
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+      - run: python windows/standalone/build.py
+      - name: Verify app image
+        shell: pwsh
+        run: |
+          $base = 'windows/standalone/build/out/Kadr'
+          foreach ($file in 'Kadr.exe','app/Native.exe','app/kadr.jar','app/ocr/tesseract.exe','app/ocr/eng.traineddata','app/ocr/rus.traineddata','notices/OCR-NOTICES.txt','runtime/bin/server/jvm.dll','notices/LICENSE') {
+            if (!(Test-Path -LiteralPath "$base/$file" -PathType Leaf)) { throw "Missing $file" }
+          }

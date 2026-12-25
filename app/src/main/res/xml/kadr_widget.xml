@@ -1,0 +1,3 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="192dp" android:minHeight="60dp" android:resizeMode="horizontal"
+    android:updatePeriodMillis="0" android:widgetCategory="home_screen" android:initialLayout="@layout/kadr_widget"/>

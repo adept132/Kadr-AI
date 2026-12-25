@@ -1,0 +1,34 @@
+name: Bug report
+description: Unexpected app behaviour or build failure
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic data. Never attach keys, tokens, login links, chat history or personal screenshots. For security reports see SECURITY.md.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Android, Windows, Both]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App and OS versions
+      placeholder: "3.4.4, Android 14"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce with a synthetic task
+      description: Include mode, screenshot source, OCR language and model if relevant. On Windows share only the relevant self-test PASS or FAIL lines.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

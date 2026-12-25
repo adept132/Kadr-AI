@@ -1,0 +1,22 @@
+Kadr AI
+Original application code: GPL-3.0-only, see GPL-3.0-only.txt.
+Tesseract4Android 4.9.0, Copyright 2019 Adaptech s.r.o., Robert Pösel
+https://github.com/adaptech-cz/Tesseract4Android/tree/4.9.0
+Tesseract 5.5.1 and Russian and English tessdata_fast language data
+https://github.com/tesseract-ocr/tesseract
+https://github.com/tesseract-ocr/tessdata_fast
+Apache License 2.0, see Apache-2.0.txt
+
+The OCR library includes Leptonica 1.85.0, libpng 1.6.48 and libjpeg v9f.
+This software is based in part on the work of the Independent JPEG Group.
+See Leptonica.txt, libpng.txt and IJG.txt.
+
+ONNX Runtime Android 1.22.0, Microsoft Corporation, MIT (assets/ort-license.txt).
+https://github.com/microsoft/onnxruntime
+See also ONNX-ThirdPartyNotices.txt.
+RuBERT-tiny by cointegrated (David Dale), MIT, https://huggingface.co/cointegrated/rubert-tiny
+Quantized ONNX conversion by onnx-community, https://huggingface.co/onnx-community/rubert-tiny-ONNX
+Modified to export the hidden states of the final encoder layer without the MLM head.
+
+KaTeX 0.19.1, MIT, https://github.com/KaTeX/KaTeX
+Local copy of the license in assets/katex/LICENSE.txt

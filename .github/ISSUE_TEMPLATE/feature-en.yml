@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest a change to the app or interface
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do and on which platform?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result
+      description: Use a fictional example without personal data.
+    validations:
+      required: true

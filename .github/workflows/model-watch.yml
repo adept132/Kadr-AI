@@ -1,0 +1,19 @@
+name: Model lifecycle report
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 * * 1'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check official notices
+        run: |
+          python3 scripts/model_watch.py "$RUNNER_TEMP/model-watch"
+          cat "$RUNNER_TEMP/model-watch/report.md" >> "$GITHUB_STEP_SUMMARY"

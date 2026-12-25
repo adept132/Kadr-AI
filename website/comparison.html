@@ -1,0 +1,50 @@
+<section class="workflow wrap" id="workflow" aria-labelledby="workflow-title">
+<h2 id="workflow-title">[[Two screenshots, one request|Два снимка, один запрос]]</h2>
+<p class="lead">[[A table on one screen, questions on the next. Compare a new chat with Kadr set up to watch screenshots and use your econometrics notes.|На первом экране таблица, на втором — вопросы. Сравните новый чат и Кадр, где уже включены наблюдение и автосбор, а к предмету добавлены лекции.]]</p>
+<div class="player" id="player">
+<div class="transport" hidden>
+<button type="button" id="play" data-play="[[Play|Смотреть]]" data-pause="[[Pause|Пауза]]" data-replay="[[Replay|Повторить]]">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg><span>[[Play|Смотреть]]</span></button>
+<div class="cue" role="group" aria-label="[[Jump to a step|Перейти к шагу]]">
+<button>[[Capture|Снимки]]</button><button>[[Attach|Сбор]]</button><button>[[Notes|Лекции]]</button><button>[[Send|Отправка]]</button><button>[[Answers|Ответы]]</button>
+</div>
+<div class="seek"><button id="back" aria-label="[[Previous step|Предыдущий шаг]]"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+<button id="next" aria-label="[[Next step|Следующий шаг]]"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+</div>
+<span class="only-reader" role="status"></span>
+<div class="film">
+<div class="lane manual">
+<h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14a4 4 0 0 1-4 4H9l-5 3V7a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Z M8 9h8m-8 4h5"/></svg>[[New chat|Новый чат]]<small>[[Manual|Вручную]]</small></h3>
+<div class="scene" hidden>{{shots}}<p>[[Capture the table and both questions.|Сделайте снимки таблицы и вопросов.]]</p></div>
+<div class="scene" hidden><div class="canvas"><div class="composer"><div class="thumbs">{{thumbs}}</div><div class="compose-line"><b>+</b>[[Attach images|Прикрепить снимки]]</div>{{cursor}}</div></div>
+<p>[[Switch to the chat and attach both images in order.|Перейдите в чат и прикрепите оба снимка по порядку.]]</p></div>
+<div class="scene" hidden><div class="canvas"><div class="files">
+<div>[[Course folder|Папка курса]]</div>
+<span>[[Lecture 03|Лекция 03]].pdf</span><span class="chosen">[[Lecture 04|Лекция 04]].pdf {{cursor}}</span><span>[[Lecture 05|Лекция 05]].pdf</span>
+</div></div><p>[[Find the lecture and attach it for context.|Найдите нужную лекцию и добавьте её к запросу.]]</p></div>
+<div class="scene" hidden><div class="canvas"><div class="composer"><div class="attachments">[[2 images|2 снимка]] · [[Lecture 04|Лекция 04]].pdf</div>
+<div class="typed">[[Use my notes. Show the formulas and number the answers.|Реши по лекции. Покажи формулы и пронумеруй ответы.]]</div><div class="send">{{up}}{{cursor}}</div></div></div>
+<p>[[Describe the format you want and send the message.|Укажите формат ответа и отправьте сообщение.]]</p></div>
+<div class="scene"><div class="canvas"><div class="chatlog"><span>[[Use the lecture notes.|Реши по лекции.]]</span><strong>1. b = [[−2.25|−2,25]] &nbsp; 2. R² = [[56.25%|56,25%]]</strong><span>[[In question 2, why square r?|Во втором задании зачем r в квадрате?]]</span></div></div>
+<p>[[Ask about question 2 in the same conversation.|Уточните в общем чате, какой шаг второго задания разобрать.]]</p></div>
+</div>
+<div class="lane automatic">
+<h3><img src="{{base}}kadr.svg" width="26" height="26" alt="">[[Kadr AI|Кадр AI]]<small>[[Auto-grouping|Автосбор]]</small></h3>
+<div class="scene" hidden>{{shots}}<p>[[Take the same screenshots. Stay in your course material.|Сделайте те же снимки, оставаясь в учебнике.]]</p></div>
+<div class="scene" hidden><div class="canvas"><div class="bundle"><div class="thumbs">{{thumbs}}</div><div class="meter"></div><strong>[[2 images · 1 request|2 снимка · 1 запрос]]</strong></div></div>
+<p>[[Kadr groups the images after a 10-second pause.|Кадр объединяет снимки после паузы в 10 секунд.]]</p></div>
+<div class="scene" hidden><div class="canvas"><div class="excerpt"><small>[[Econometrics · Lecture 04 · p. 8|Эконометрика · Лекция 04 · с. 8]]</small><strong>[[Simple linear regression|Парная линейная регрессия]]</strong><mark>b = r · sᵧ / sₓ &nbsp; &nbsp; R² = r²</mark></div></div>
+<p>[[Kadr finds a matching passage on this device.|Кадр находит нужный фрагмент лекции на устройстве.]]</p></div>
+<div class="scene" hidden><div class="canvas"><div class="packet">
+<div>[[2 screenshots|2 снимка]]</div><div>[[Lecture excerpt|Фрагмент лекции]]</div><div>[[Saved instructions|Ваши инструкции]]</div>
+</div></div>
+<p>[[Kadr sends both images with the excerpt and saved instructions.|Кадр сам отправляет снимки, фрагмент лекции и инструкции.]]</p></div>
+<div class="scene"><div class="canvas"><div class="notice"><small><img src="{{base}}kadr.svg" width="22" height="22" alt="">[[Kadr AI · Notification|Кадр AI · Уведомление]]</small><strong>1. b = [[−2.25|−2,25]]</strong><strong>2. R² = [[56.25%|56,25%]]</strong></div></div>
+<p>[[Open the notification and select question 2 to continue its chat.|Откройте уведомление и выберите № 2, чтобы продолжить его чат.]]</p></div>
+</div>
+</div>
+</div>
+<p class="fine">[[Illustration with prepared answers. Playback does not measure response time. Choose <strong>Solve now</strong> in Kadr to skip the wait and the task filter.|Пример с готовыми ответами. Скорость воспроизведения условная. Кнопка <strong>«Решить сейчас»</strong> в Кадре пропускает ожидание и фильтр заданий.]]</p>
+<details class="transcript"><summary>[[Read the comparison|Прочитать сравнение]]{{arrow}}</summary>
+<p>[[In a fresh chat, you attach both images and the lecture, then describe the answer format. Kadr can pick up the images, search your chosen subject and send the relevant passages with your saved instructions. It takes up to five related screenshots and normally waits 10 seconds after the last one. Both examples use the same data and reach the same answers.|В новом чате вы прикладываете два снимка и лекцию, затем описываете формат решения. Кадр может сам собрать до пяти связанных снимков, найти фрагменты по выбранному предмету и отправить их с вашими инструкциями. Обычно он ждёт 10 секунд после последнего снимка. В обоих примерах данные и ответы одинаковые.]]</p></details>
+</section>

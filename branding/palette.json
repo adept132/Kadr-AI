@@ -1,0 +1,11 @@
+{
+  "light": {
+    "bg": "#fbfcfa", "paper": "#ffffff", "ink": "#142e37", "muted": "#506473",
+    "accent": "#006a5c", "soft": "#def5ed", "line": "#d9e3e7", "focus": "#0b62c0", "error": "#982a20"
+  },
+  "dark": {
+    "bg": "#10191e", "paper": "#1b272e", "ink": "#e7f4f3", "muted": "#aabfc9",
+    "accent": "#72e7c5", "soft": "#203e3c", "line": "#364950", "focus": "#91caff", "error": "#ffb4a8"
+  },
+  "fixed": {"button": "#006e5e", "on-button": "#ffffff", "mint": "#90f2cd"}
+}

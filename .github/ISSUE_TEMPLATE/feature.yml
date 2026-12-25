@@ -1,0 +1,17 @@
+name: Предложение
+description: Изменение поведения или интерфейса
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что хотите сделать и на какой платформе
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Как должен выглядеть результат
+      description: Используйте вымышленный пример без личных данных.
+    validations:
+      required: true

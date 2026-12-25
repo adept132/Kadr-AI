@@ -1,0 +1,82 @@
+{
+  "ChatGPT": {
+    "digest": "1fb0418b1201926851c867fdc669c91e480e7a91585de1b55d9b9a413b37968b",
+    "lines": 753,
+    "models": [
+      "gpt-4.1",
+      "gpt-4o",
+      "gpt-5",
+      "gpt-5.1",
+      "gpt-6.1-terra",
+      "gpt-6.2-sol"
+    ]
+  },
+  "Claude": {
+    "digest": "6adf4ee013fb100769d2f76d63af399ba756e50da2f79c13819c89384812de9c",
+    "lines": 820,
+    "models": [
+      "claude-opus-4-6",
+      "claude-sonnet-4-6"
+    ]
+  },
+  "Gemini": {
+    "digest": "98c9c0be1290b49b58f8133558863b8adeff92430aa70297b2c74e9218be39b0",
+    "lines": 1646,
+    "models": [
+      "gemini-3.1-flash-lite",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite"
+    ]
+  },
+  "Groq": {
+    "digest": "44730e95586610273fb5cb675aef0d5b52898a62037e9ce49e44418ac2d5644c",
+    "lines": 755,
+    "models": [
+      "qwen/qwen3.8-27b"
+    ]
+  },
+  "Mistral": {
+    "digest": "5f552b3c0aa88b2579b2d6f54663280bcbcc050fc34adb68bf32056543dab960",
+    "lines": 60,
+    "models": [
+      "ministral-3b-2512",
+      "mistral-small-latest"
+    ]
+  },
+  "OpenAI API": {
+    "digest": "884499c09e8d5dbdc3827e5b84d49a9320dd6fa69d7b536b4d96b2a4741e0fe9",
+    "lines": 1334,
+    "models": [
+      "gpt-4.1",
+      "gpt-4.1-mini",
+      "gpt-4.1-nano",
+      "gpt-4o",
+      "gpt-4o-mini",
+      "gpt-5",
+      "gpt-5-mini",
+      "gpt-5-nano",
+      "gpt-5.1",
+      "gpt-5.4-nano",
+      "gpt-6-luna",
+      "gpt-6.1-terra",
+      "gpt-6.2-sol"
+    ]
+  },
+  "OpenAI pricing": {
+    "digest": "5e46f7bcea3ae6dd899f14b580f50ac7d06824a8deced0a2142146e854328ba0",
+    "lines": 259,
+    "models": [
+      "gpt-4.1-mini",
+      "gpt-4o-mini",
+      "gpt-6-luna",
+      "gpt-6.1-terra",
+      "gpt-6.2-sol",
+      "gpt-6.3-astra"
+    ]
+  },
+  "OpenRouter": {
+    "digest": "53cc6ed43e15d79e9b48b8bcef1e847d186faab3390aaa7b6f26cc1c7fbc5fac",
+    "lines": 3911,
+    "models": []
+  }
+}
